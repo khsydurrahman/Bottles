@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Aquafina",
+    "size": "1 Liter",
+    "weight": "40g",
+    "usableTime": "Single use",
+    "temperatureSupport": "Cold only",
+    "price": 30,
+    "material": "Plastic"
+  },
+  {
+    "id": 2,
+    "name": "Kinley",
+    "size": "500 ml",
+    "weight": "25g",
+    "usableTime": "Single use",
+    "temperatureSupport": "Cold only",
+    "price": 20,
+    "material": "Plastic"
+  },
+  {
+    "id": 3,
+    "name": "Mum",
+    "size": "1.5 Liter",
+    "weight": "50g",
+    "usableTime": "Single use",
+    "temperatureSupport": "Cold only",
+    "price": 35,
+    "material": "Plastic"
+  },
+  {
+    "id": 4,
+    "name": "Fresh",
+    "size": "1 Liter",
+    "weight": "45g",
+    "usableTime": "3–5 days (reuse)",
+    "temperatureSupport": "Cold & Warm (not hot)",
+    "price": 25,
+    "material": "Plastic"
+  },
+  {
+    "id": 5,
+    "name": "Pran",
+    "size": "2 Liter",
+    "weight": "60g",
+    "usableTime": "3–7 days (reuse)",
+    "temperatureSupport": "Cold & Warm (not hot)",
+    "price": 45,
+    "material": "Plastic"
+  }
+]
